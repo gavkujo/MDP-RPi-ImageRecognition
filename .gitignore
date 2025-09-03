@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.mdpv2/
+
+data.zip
+
+data/
+
+yolo8n.pt
